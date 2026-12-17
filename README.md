@@ -1,4 +1,4 @@
-# khushiee's Birthday
+# Madhurrr's Birthday
 
-### A small birthday gift for my best friend <3
-#### 26 feb, 2026 ( well it took me alot more time than I had initially planned) 
+### A small birthday gift for the best cousin evahhhh <3
+#### 18 December, 2026 
